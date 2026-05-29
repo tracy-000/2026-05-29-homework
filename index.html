@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Steam 遊戲平台 - 精選遊戲推薦</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 導覽列 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">🎮 Steam</h1>
+            <ul class="nav-menu">
+                <li><a href="#hero">首頁</a></li>
+                <li><a href="#games">推薦遊戲</a></li>
+                <li><a href="#sale">特惠活動</a></li>
+                <li><a href="#faq">常見問題</a></li>
+                <li><a href="#contact">聯絡我們</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero 區 - 首頁大圖 -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h2 class="hero-title">歡迎來到 Steam</h2>
+            <p class="hero-subtitle">發現數千款優質遊戲，享受特價優惠與社群互動</p>
+            <button class="btn btn-primary btn-hero-highlight" onclick="document.getElementById('games').scrollIntoView({behavior: 'smooth'})">
+                探索遊戲
+            </button>
+        </div>
+    </section>
+
+    <!-- 精選遊戲區 -->
+    <section id="games" class="games">
+        <div class="container">
+            <h2>精選推薦遊戲</h2>
+            <p class="section-subtitle">Steam 上最受歡迎的遊戲</p>
+            
+            <div class="games-grid">
+                <!-- 遊戲卡片 1 -->
+                <div class="game-card">
+                    <div class="game-image">🎮</div>
+                    <h3>冒險</h3>
+                    <p class="game-description">
+                        一款充滿奇幻色彩的冒險遊戲，探索廣闊的開放世界。
+                    </p>
+                    <p class="game-price">NT$599</p>
+                    <button class="btn btn-secondary">查看詳情</button>
+                </div>
+
+                <!-- 遊戲卡片 2 -->
+                <div class="game-card">
+                    <div class="game-image">⚔️</div>
+                    <h3>戰鬥</h3>
+                    <p class="game-description">
+                        刺激的戰鬥遊戲，與玩家對戰，成為真正的英雄。
+                    </p>
+                    <p class="game-price">NT$399</p>
+                    <button class="btn btn-secondary">查看詳情</button>
+                </div>
+
+                <!-- 遊戲卡片 3 -->
+                <div class="game-card">
+                    <div class="game-image">🚀</div>
+                    <h3>太空探險家</h3>
+                    <p class="game-description">
+                        探索宇宙，發現新的星球與文明，體驗無邊的冒險。
+                    </p>
+                    <p class="game-price">NT$799</p>
+                    <button class="btn btn-secondary">查看詳情</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 最新特惠區 -->
+    <section id="sale" class="sale">
+        <div class="container">
+            <h2>限時特惠活動</h2>
+            <p class="section-subtitle">精選遊戲限時折扣，優惠只到月底！</p>
+            
+            <div class="sale-grid">
+                <!-- 特惠卡片 1 -->
+                <div class="sale-card">
+                    <div class="discount-badge">-30%</div>
+                    <div class="game-image">🎯</div>
+                    <h3>謎題大師</h3>
+                    <p class="original-price">原價 NT$499</p>
+                    <p class="sale-price">特價 NT$349</p>
+                    <button class="btn btn-sale">立即購買</button>
+                </div>
+
+                <!-- 特惠卡片 2 -->
+                <div class="sale-card">
+                    <div class="discount-badge">-50%</div>
+                    <div class="game-image">🏃</div>
+                    <h3>快速奔跑者</h3>
+                    <p class="original-price">原價 NT$399</p>
+                    <p class="sale-price">特價 NT$199</p>
+                    <button class="btn btn-sale">立即購買</button>
+                </div>
+
+                <!-- 特惠卡片 3 -->
+                <div class="sale-card">
+                    <div class="discount-badge">-20%</div>
+                    <div class="game-image">🌟</div>
+                    <h3>星際旅人</h3>
+                    <p class="original-price">原價 NT$999</p>
+                    <p class="sale-price">特價 NT$799</p>
+                    <button class="btn btn-sale">立即購買</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 常見問題區 -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <h2>常見問題</h2>
+            <p class="section-subtitle">快速解答您的疑問</p>
+            
+            <div class="faq-container">
+                <!-- FAQ 項目 1 -->
+                <div class="faq-item">
+                    <h3 class="faq-question">💡 Steam 是什麼？</h3>
+                    <p class="faq-answer">
+                        Steam 是全球最大的 PC 遊戲數位發行平台，提供數千款遊戲、豐富的社群功能與獨特的評價系統。
+                    </p>
+                </div>
+
+                <!-- FAQ 項目 2 -->
+                <div class="faq-item">
+                    <h3 class="faq-question">🛒 如何購買遊戲？</h3>
+                    <p class="faq-answer">
+                        在 Steam 上註冊帳號，選擇喜歡的遊戲，加入購物車，完成結帳即可下載遊戲。支援多種付款方式。
+                    </p>
+                </div>
+
+                <!-- FAQ 項目 3 -->
+                <div class="faq-item">
+                    <h3 class="faq-question">💾 遊戲可以退款嗎？</h3>
+                    <p class="faq-answer">
+                        可以。購買後 14 天內，且遊戲時間未超過 2 小時，即可申請退款。退款會返回您的 Steam 錢包。
+                    </p>
+                </div>
+
+                <!-- FAQ 項目 4 -->
+                <div class="faq-item">
+                    <h3 class="faq-question">👥 Steam 社群有什麼功能？</h3>
+                    <p class="faq-answer">
+                        Steam 社群提供評論、文章、截圖分享、成就展示、玩家討論等功能，讓玩家互相交流與推薦。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 聯絡表單區 -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>聯絡我們</h2>
+            <p class="section-subtitle">有任何問題？請填寫表單，我們會盡快回覆</p>
+            
+            <form class="contact-form" id="contactForm">
+                <!-- 姓名欄位 -->
+                <div class="form-group">
+                    <label for="name">姓名 *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <!-- Email 欄位 -->
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <!-- 主旨欄位 -->
+                <div class="form-group">
+                    <label for="subject">主旨 *</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+
+                <!-- 訊息欄位 -->
+                <div class="form-group">
+                    <label for="message">訊息 *</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+
+                <!-- 提交按鈕 -->
+                <button type="submit" class="btn btn-primary">發送訊息</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 頁尾 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- 公司資訊 -->
+                <div class="footer-section">
+                    <h3>Steam 遊戲平台</h3>
+                    <p class="footer-desc">發現數千款優質遊戲，加入全球遊戲社群。</p>
+                </div>
+
+                <!-- 聯絡資訊 -->
+                <div class="footer-section">
+                    <h4>聯絡資訊</h4>
+                    <p>📧 Email: <a href="mailto:support@steam.com">support@steam.com</a></p>
+                    <p>📞 電話: +1-425-XXX-XXXX</p>
+                </div>
+
+                <!-- 社群連結 -->
+                <div class="footer-section">
+                    <h4>關注我們</h4>
+                    <div class="social-links">
+                        <a href="https://facebook.com" target="_blank" title="Facebook">📱 Facebook</a>
+                        <a href="https://twitter.com" target="_blank" title="Twitter">🐦 Twitter</a>
+                        <a href="https://instagram.com" target="_blank" title="Instagram">📸 Instagram</a>
+                        <a href="https://youtube.com" target="_blank" title="YouTube">▶️ YouTube</a>
+                    </div>
+                </div>
+
+                <!-- 快速連結 -->
+                <div class="footer-section">
+                    <h4>快速連結</h4>
+                    <ul class="footer-links">
+                        <li><a href="#hero">首頁</a></li>
+                        <li><a href="#games">遊戲</a></li>
+                        <li><a href="#sale">特惠</a></li>
+                        <li><a href="#contact">聯絡</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 版權資訊 -->
+            <div class="footer-bottom">
+                <p>&copy; 2025 Steam 遊戲平台。所有權利保留。</p>
+                <p class="footer-disclaimer">此為教學示範網站。Steam 是 Valve Corporation 的商標。</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 引入 JavaScript 檔案 -->
+    <script src="script.js"></script>
+</body>
+</html>
